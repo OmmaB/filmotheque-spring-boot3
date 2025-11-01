@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Ajouter un Film</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<h2>Ajouter un Film</h2>
+<form th:action="@{/film/save}" th:object="${film}" method="post">
+    Titre: <input type="text" th:field="*{titre}" /><br>
+    Description: <input type="text" th:field="*{description}" /><br>
+    Année: <input type="number" th:field="*{annee}" /><br>
+    <button type="submit">Enregistrer</button>
+</form>
+</body>
+</html>

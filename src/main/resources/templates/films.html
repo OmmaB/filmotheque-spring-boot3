@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Liste des Films</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<h2>Liste des Films</h2>
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Titre</th>
+        <th>Description</th>
+        <th>Année</th>
+    </tr>
+    <tr th:each="film : ${films}">
+        <td th:text="${film.id}"></td>
+        <td th:text="${film.titre}"></td>
+        <td th:text="${film.description}"></td>
+        <td th:text="${film.annee}"></td>
+    </tr>
+</table>
+
+<a href="/film/new">Ajouter un film</a>
+</body>
+</html>
